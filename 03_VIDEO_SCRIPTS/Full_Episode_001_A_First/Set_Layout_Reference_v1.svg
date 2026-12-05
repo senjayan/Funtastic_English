@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <title>Episode 001 activity room blocking reference</title>
+  <desc>Simple text-free classroom set layout: Adhiraiyan on the left, table and learning display on the right, warm daylight.</desc>
+  <rect width="1280" height="720" fill="#f6eedf"/>
+  <rect y="0" width="1280" height="455" fill="#fff8ea"/>
+  <rect y="455" width="1280" height="265" fill="#cfb996"/>
+  <rect x="88" y="66" width="245" height="250" rx="10" fill="#d7eff0" stroke="#a3bcb9" stroke-width="8"/>
+  <path d="M210 66v250M88 190h245" stroke="#f8f1df" stroke-width="9"/>
+  <circle cx="270" cy="120" r="42" fill="#f4d58c" opacity=".75"/>
+  <path d="M332 110L530 195M332 175L535 245" stroke="#f6dda0" stroke-width="24" opacity=".27"/>
+  <rect x="742" y="76" width="420" height="260" rx="18" fill="#f8faf6" stroke="#7d9a8e" stroke-width="10"/>
+  <rect x="782" y="120" width="340" height="164" rx="10" fill="#eaf2e8"/>
+  <rect x="821" y="153" width="75" height="95" rx="10" fill="#fffdf5" stroke="#d6c7aa" stroke-width="4"/>
+  <rect x="914" y="153" width="75" height="95" rx="10" fill="#fffdf5" stroke="#d6c7aa" stroke-width="4"/>
+  <rect x="1007" y="153" width="75" height="95" rx="10" fill="#fffdf5" stroke="#d6c7aa" stroke-width="4"/>
+  <path d="M952 336v58m-42 0h84" stroke="#7b6652" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="882" cy="510" rx="290" ry="88" fill="#ae805b"/>
+  <path d="M630 510h505l-34 165H671z" fill="#c4976f"/>
+  <ellipse cx="882" cy="501" rx="290" ry="72" fill="#d5aa7e"/>
+  <ellipse cx="850" cy="484" rx="34" ry="28" fill="#d84a36"/>
+  <path d="M850 455q2-20 18-24" fill="none" stroke="#517b4c" stroke-width="8" stroke-linecap="round"/>
+  <rect x="934" y="456" width="82" height="56" rx="5" fill="#fffdf7" stroke="#8c785f" stroke-width="4" transform="rotate(-5 934 456)"/>
+  <rect x="1029" y="460" width="55" height="52" rx="4" fill="#e7cf9d" stroke="#9b815c" stroke-width="4"/>
+  <!-- neutral child-height stand-in silhouette: layout only, not character design -->
+  <circle cx="420" cy="335" r="60" fill="#a96747"/>
+  <path d="M364 325q6-86 76-66 42 12 42 68-28-24-66-23-28 1-52 21" fill="#24252a"/>
+  <rect x="371" y="321" width="42" height="25" rx="10" fill="none" stroke="#24466e" stroke-width="7"/>
+  <rect x="427" y="321" width="42" height="25" rx="10" fill="none" stroke="#24466e" stroke-width="7"/>
+  <path d="M413 333h14" stroke="#24466e" stroke-width="6"/>
+  <path d="M327 404q93-42 185 0l40 195H287z" fill="#28629b"/>
+</svg>

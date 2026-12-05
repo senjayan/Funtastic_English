@@ -1,0 +1,30 @@
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Blender caches and backups
+*.blend1
+*.blend2
+*.tmp
+*.cache
+
+# Local Blender portable build (large, machine-specific; do not add to source history)
+tools/blender/
+
+# Generated technical renders: keep deliverable clips/scenes/previews; omit intermediate frame sequences
+experiments/blender_apple_room/output/
+!experiments/blender_apple_room/output/
+experiments/blender_apple_room/output/*
+!experiments/blender_apple_room/output/apple_room_*.avi
+!experiments/blender_apple_room/output/apple_room_*.blend
+!experiments/blender_apple_room/output/preview_*.png
+experiments/blender_apple_room/output/*.blend1
+
+# Private source media stays local
+01_CHARACTER_BIBLE/Character_References/Adhiraiyan_v4_HeyGen_PhotoAvatar_Source.png
+*.wav
