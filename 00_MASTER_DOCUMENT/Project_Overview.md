@@ -16,8 +16,6 @@ This is intended as an expandable, long-running learning series; it is not cappe
 
 The initial ten titles are a starting pool of draft ideas, not the full curriculum, a release sequence, or a limit on the series. Plan a curriculum coverage map before expanding the script backlog, so episodes build prerequisites, revisit learning and avoid gaps or unnecessary duplication.
 
-Keep this project separate from *The Adventures of Adhiraiyan* / Aalamaram Studios.
-
 ## Creative principles
 
 - Adhiraiyan leads the story; he is not merely a presenter.

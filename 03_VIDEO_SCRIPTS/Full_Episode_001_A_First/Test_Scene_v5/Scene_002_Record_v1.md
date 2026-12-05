@@ -1,7 +1,7 @@
 ﻿# Episode 001 — Scene 002 Generation Record
 
 **Status:** GENERATION PROCESSING — final audio, subtitles and visual QA pending  
-**Project:** Funtastic English  
+**Project:** Funtastic_English
 **Episode:** 001 — A First  
 **Created:** 26 November 2026
 

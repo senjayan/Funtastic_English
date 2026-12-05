@@ -2,7 +2,7 @@
 
 ## Project scope
 
-Work only on the independent Funtastic_English project and YouTube channel. Keep it separate from *The Adventures of Adhiraiyan* / Aalamaram Studios. Use `00_MASTER_DOCUMENT/Project_Overview.md` for project facts, proposals and open decisions.
+Work only on the independent Funtastic_English project and YouTube channel. Use `00_MASTER_DOCUMENT/Project_Overview.md` for project facts, proposals and open decisions.
 
 ## Working rules
 
