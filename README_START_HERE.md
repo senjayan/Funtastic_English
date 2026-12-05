@@ -4,6 +4,8 @@ An independent animated English-learning series for children aged approximately 
 
 ## Start here
 
+**Current workspace:** `C:\Users\senja\Documents\Funtastic_English` (local Documents copy, connected to `origin/main`). The OneDrive folder is a separate older copy. Current edits are uncommitted; nothing has been pushed.
+
 1. [`AGENTS.md`](AGENTS.md) — workspace instructions.
 2. [`Project Overview`](00_MASTER_DOCUMENT/Project_Overview.md) — project decisions, proposals and open questions.
 3. [`Script Approval Workflow`](00_MASTER_DOCUMENT/Script_Approval_Workflow.md) — episode development and production statuses.

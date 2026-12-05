@@ -1,0 +1,35 @@
+1
+00:00:03,600 --> 00:00:06,500
+The open day is nearly here.
+
+2
+00:00:06,500 --> 00:00:14,300
+I'm setting up my First Sound Finder game: visitors hear a word, then choose its first sound.
+
+3
+00:00:14,300 --> 00:00:17,200
+The first card is apple.
+
+4
+00:00:17,200 --> 00:00:25,700
+I know the letter name A -- ay -- but is that the sound at the start of apple?
+
+5
+00:00:25,700 --> 00:00:31,000
+I want to give my visitors a clue they can really use.
+
+6
+00:00:31,000 --> 00:00:37,000
+Let's listen! That's why I need a sound clue.
+
+7
+00:00:37,000 --> 00:00:45,200
+A picture can help us understand a word, but it can't show us how to read every word.
+
+8
+00:00:45,200 --> 00:00:51,600
+Phonics helps us learn the links between speech sounds and written spellings.
+
+9
+00:00:51,600 --> 00:01:03,200
+When a word uses spellings we've learned, we can look at them, say their sounds and blend those sounds to read.

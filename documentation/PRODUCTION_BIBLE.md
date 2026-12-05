@@ -4,7 +4,7 @@
 
 ## Objective
 
-Develop a sustainable production pipeline with no additional spend as the default. The first engineering proof is a small procedural Blender scene that exercises scene creation, camera, lighting, animation and export. This test is not an episode, does not establish a final look, and does not authorise cloud use or paid services.
+Develop a sustainable production pipeline with no additional spend as the default. The initial engineering proof was a small procedural Blender scene. It is complete. Current work is refining a rough local Adhiraiyan blockout. A four-second silent acting preview exercises the weighted limb meshes and head controls; this remains technical work, not an approved character design or episode. No cloud use or paid services are authorised.
 
 ## Source of truth
 

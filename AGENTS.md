@@ -2,6 +2,8 @@
 
 ## Project scope
 
+Active local workspace: `C:\Users\senja\Documents\Funtastic_English`. The OneDrive `ADHIRAIYAN_ENGLISH_LEARNING` folder is a separate older copy; do not use it unless the user directs you to.
+
 Work only on the independent Funtastic_English project and YouTube channel. Use `00_MASTER_DOCUMENT/Project_Overview.md` for project facts, proposals and open decisions.
 
 ## Working rules
